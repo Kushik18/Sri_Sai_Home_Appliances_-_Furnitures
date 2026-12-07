@@ -15,6 +15,22 @@ import AuthProvider from "@/components/AuthProvider";
 export const metadata: Metadata = {
   title: "Sri Sai Home Appliances and Furnitures | Mysuru",
   description: "Your one-stop destination for premium home appliances and elegant furniture in Mysuru. Best prices and official brand warranty.",
+  metadataBase: new URL("https://www.srisaihomeappliancesandfurnitures.in"),
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Sri Sai Home Appliances and Furnitures",
+    title: "Sri Sai Home Appliances and Furnitures | Mysuru",
+    description: "Premium home appliances and furniture in Mysuru. Best prices and official brand warranty.",
+    locale: "en_IN",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Sri Sai Home Appliances and Furnitures, Mysuru" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sri Sai Home Appliances and Furnitures | Mysuru",
+    description: "Premium home appliances and furniture in Mysuru. Best prices and official brand warranty.",
+    images: ["/og-image.jpg"],
+  },
   icons: {
     icon: [
       { url: "/favicon-192.png", sizes: "192x192", type: "image/png" },
