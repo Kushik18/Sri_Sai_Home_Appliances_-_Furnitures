@@ -1,15 +1,15 @@
 "use server"
 
 import { prisma } from "@/lib/prisma"
+import { normalizeSearchQuery, storeNameFor } from "@/lib/searchQuery"
 
 export async function getSearchSuggestions(query: string, storeType: string) {
   if (!query || query.trim() === "") return []
 
-  // Ensure query is alphanumeric to avoid regex syntax errors in raw query
-  const normalizedQuery = query.trim().replace(/[^a-zA-Z0-9\s]/g, '')
+  const normalizedQuery = normalizeSearchQuery(query)
   if (!normalizedQuery) return []
 
-  const storeName = storeType === "appliances" ? "Appliances" : "Furniture"
+  const storeName = storeNameFor(storeType)
 
   try {
     const searchTerm = `%${normalizedQuery}%`
