@@ -1,10 +1,16 @@
 # Sri Sai Home Appliances & Furnitures
 
+[![CI](https://github.com/Kushik18/Sri_Sai_Home_Appliances_-_Furnitures/actions/workflows/ci.yml/badge.svg)](https://github.com/Kushik18/Sri_Sai_Home_Appliances_-_Furnitures/actions/workflows/ci.yml)
+
 > **Production Commercial E-Commerce & Catalog Platform**  
 > 🌐 **Live Website**: [www.srisaihomeappliancesandfurnitures.in](https://www.srisaihomeappliancesandfurnitures.in/)  
 > 📍 **Client**: Sri Sai Home Appliances & Furnitures (Mysuru, Karnataka, India)
 
 ---
+
+| Home | Appliance catalogue (1,468 products) |
+|---|---|
+| ![Home page with the appliance hero](docs/home-desktop.jpg) | ![Appliance listing with category filters](docs/appliances-desktop.jpg) |
 
 ## 📌 Project Overview
 
@@ -137,6 +143,15 @@ npm run dev
 ```
 
 Visit `http://localhost:3000` to interact with the local development instance.
+
+### Tests
+
+```bash
+npm test            # Vitest: rate limiter, enquiry validation, search-query cleaning
+npm run typecheck   # tsc --noEmit
+```
+
+CI runs both on every push and pull request.
 
 ---
 
